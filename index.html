@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="مطابخ أبو عمر – تصميم وتركيب وتجديد مطابخ الألمنيوم بالرياض. خبرة أكثر من 12 سنة. ضمان شامل وأسعار تنافسية. احصل على عرض سعر مجاني." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#1a1c1e" />
+  <title>مطابخ أبو عمر | تصميم وتركيب مطابخ ألمنيوم بالرياض – خبرة 12 سنة</title>
+
+  <link rel="canonical" href="https://aboomer.com/" />
+
+  <!-- Open Graph (مشاركة واتساب / تيك توك / تويتر) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="مطابخ أبو عمر | مطابخ ألمنيوم بالرياض" />
+  <meta property="og:description" content="تصميم وتركيب مطابخ ألمنيوم فاخرة بالرياض. خبرة +12 سنة. ضمان شامل وأسعار تنافسية." />
+  <meta property="og:image" content="https://aboomer.com/images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="مطبخ ألمنيوم فاخر من تنفيذ مطابخ أبو عمر بالرياض" />
+  <meta property="og:url" content="https://aboomer.com/" />
+  <meta property="og:locale" content="ar_SA" />
+  <meta property="og:site_name" content="مطابخ أبو عمر" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="مطابخ أبو عمر | مطابخ ألمنيوم بالرياض" />
+  <meta name="twitter:description" content="تصميم وتركيب مطابخ ألمنيوم فاخرة بالرياض. خبرة +12 سنة." />
+  <meta name="twitter:image" content="https://aboomer.com/images/og-image.jpg" />
+  <meta name="twitter:image:alt" content="مطبخ ألمنيوم فاخر من تنفيذ مطابخ أبو عمر بالرياض" />
+
+  <!-- أيقونات الموقع -->
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+  <!-- بيانات منظمة: نشاط تجاري محلي -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "مطابخ أبو عمر",
+    "description": "تصميم وتركيب وتجديد مطابخ الألمنيوم بالرياض",
+    "url": "https://aboomer.com/",
+    "image": "https://aboomer.com/images/IMG-20261106-WA0013.jpg",
+    "telephone": ["+966532757862", "+966504715788"],
+    "address": { "@type": "PostalAddress", "streetAddress": "شمال الرياض", "addressLocality": "الرياض", "addressRegion": "منطقة الرياض", "addressCountry": "SA" },
+    "areaServed": "الرياض",
+    "priceRange": "$$",
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday","Sunday","Monday","Tuesday","Wednesday","Thursday"],
+      "opens": "08:00",
+      "closes": "22:00"
+    }],
+    "sameAs": ["https://www.tiktok.com/@abo2omer"]
+  }
+  </script>
+
+  <!-- Google Fonts: Alexandria (الأوزان المستخدمة فقط) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- تحميل مسبق: خلفية القسم الرئيسي فقط (أعلى أولوية لتحسين LCP) -->
+  <link rel="preload" as="image" href="images/hero.jpg" fetchpriority="high" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- عند تعطيل JS: إخفاء شاشة التحميل والمؤشر المخصص فوراً -->
+  <noscript><style>#loader,.cursor-dot,.cursor-ring{display:none!important}</style></noscript>
+</head>
+
+<body>
+  <!-- ═══ PAGE LOADER ═══ -->
+  <div id="loader" role="status" aria-label="جارٍ التحميل">
+    <div class="loader-brand">مطابخ <span>أبو عمر</span></div>
+    <div class="loader-track">
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <!-- ═══ CUSTOM CURSOR ═══ -->
+  <div class="cursor-dot"  id="cursorDot"  aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- ═══ LIGHTBOX ═══ -->
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="عرض الصورة">
+    <button class="lightbox-close" id="lightboxClose" aria-label="إغلاق">✕</button>
+    <img class="lightbox-img" id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" />
+  </div>
+
+  <!-- ═══ MOBILE NAV ═══ -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="القائمة الرئيسية">
+    <a href="#about"    onclick="closeMobileNav()">من نحن</a>
+    <a href="#services" onclick="closeMobileNav()">خدماتنا</a>
+    <a href="#gallery"  onclick="closeMobileNav()">أعمالنا</a>
+    <a href="#contact"  onclick="closeMobileNav()" class="btn btn-gold" style="margin-top:1rem">تواصل معنا</a>
+  </nav>
+
+  <!-- ═══ HEADER ═══ -->
+  <header id="header" role="banner">
+    <a href="#hero" class="logo" aria-label="مطابخ أبو عمر - الرئيسية">مطابخ <span>أبو عمر</span></a>
+
+    <nav aria-label="التنقل الرئيسي">
+      <a href="#about">من نحن</a>
+      <a href="#services">خدماتنا</a>
+      <a href="#gallery">أعمالنا</a>
+    </nav>
+
+    <div class="nav-cta">
+      <a href="https://wa.me/966532757862" class="btn btn-gold" aria-label="تواصل عبر واتساب">💬 تواصل معنا</a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobileNav">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ═══ MAIN CONTENT ═══ -->
+  <main>
+
+    <!-- HERO -->
+    <section id="hero" aria-label="القسم الرئيسي">
+      <div class="hero-bg" id="heroBg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="particles" aria-hidden="true" id="particles"></div>
+
+      <div class="hero-content">
+        <div class="hero-badge">⭐ الخيار الأول للمطابخ الألمنيوم بالرياض</div>
+
+        <h1 class="hero-title">
+          نصنع مطابخ ألمنيوم بالرياض<br/>
+          <span class="gold-text">تعكس شخصيتك</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          مطابخ أبو عمر — خبرة تمتد أكثر من ١٢ سنة في تصميم وتركيب المطابخ الألمنيوم الفاخرة بالرياض.
+          جودة لا تُساوم، وأسعار تُرضي الجميع.
+        </p>
+
+        <div class="hero-actions">
+          <a href="https://wa.me/966532757862" class="btn btn-gold" aria-label="احصل على عرض سعر عبر واتساب">
+            💬 احصل على عرض سعر
+          </a>
+          <a href="#gallery" class="btn btn-outline">🖼️ شاهد أعمالنا</a>
+          <a href="https://www.tiktok.com/@abo2omer" data-tiktok class="btn btn-tiktok" target="_blank" rel="noopener noreferrer" aria-label="تابعنا على تيك توك">🎵 تابعنا على تيك توك</a>
+        </div>
+      </div>
+
+      <div class="scroll-indicator" id="scrollIndicator" role="button" aria-label="التمرير للأسفل" tabindex="0">
+        <span>اكتشف المزيد</span>
+        <div class="scroll-arrow" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" aria-label="من نحن">
+      <div class="about-quote-card reveal-left">
+        <p>
+          "جودة المطبخ لا تُقاس بسعره، بل بحرفية صناعته ومتانة مكوناته.
+          نحن في مطابخ أبو عمر نضمن لك الاثنين معاً."
+        </p>
+        <div class="quote-author">
+          <div class="author-avatar" aria-hidden="true">👨‍🍳</div>
+          <div class="author-info">
+            <div class="name">أبو عمر</div>
+            <div class="title">المؤسس والمدير التنفيذي</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-text reveal-right">
+        <h2>نحن <span>خبراء</span> المطابخ الألمنيوم</h2>
+        <p>
+          منذ أكثر من ١٢ عاماً، قدّمنا مطابخ فاخرة لعائلات الرياض بأعلى معايير الجودة والإتقان.
+          نعمل بشغف حقيقي لتحويل مطبخك إلى مكان تستمتع فيه كل يوم.
+        </p>
+        <ul class="about-bullets" role="list">
+          <li>خامات ألمنيوم أوروبية عالية الجودة</li>
+          <li>تصميم مخصص حسب مساحتك وذوقك</li>
+          <li>فريق تركيب محترف ومتخصص</li>
+          <li>ضمان شامل على جميع الأعمال</li>
+          <li>أسعار تنافسية مع جودة لا تُضاهى</li>
+        </ul>
+        <a href="https://wa.me/966532757862" class="btn btn-gold">تواصل معنا الآن ←</a>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" aria-label="خدماتنا">
+      <div class="section-header reveal">
+        <span class="section-tag">ما نقدمه</span>
+        <h2 class="section-title">خدماتنا <span class="gold-text">المتميزة</span></h2>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal delay-1">
+          <div class="service-icon" aria-hidden="true">🏗️</div>
+          <h3>تصميم المطابخ</h3>
+          <p>نصمم لك مطبخ أحلامك بتقنيات ثلاثية الأبعاد قبل التنفيذ، لتتخيل النتيجة بوضوح قبل البدء.</p>
+        </article>
+        <article class="service-card reveal delay-2">
+          <div class="service-icon" aria-hidden="true">🔧</div>
+          <h3>تركيب الألمنيوم</h3>
+          <p>فريق متخصص يركب مطبخك بأعلى دقة وإتقان، مع استخدام أفضل خامات الألمنيوم الأوروبية.</p>
+        </article>
+        <article class="service-card reveal delay-3">
+          <div class="service-icon" aria-hidden="true">✨</div>
+          <h3>التجديد والترميم</h3>
+          <p>هل مطبخك القديم يحتاج لروح جديدة؟ نجدد مطبخك بأسعار معقولة ونتائج مبهرة.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- WHY US -->
+    <section id="why-us" aria-label="لماذا نحن">
+      <div class="section-header reveal">
+        <span class="section-tag">مميزاتنا</span>
+        <h2 class="section-title section-title-dark">لماذا تختار <span class="gold-text">أبو عمر؟</span></h2>
+      </div>
+
+      <div class="why-grid">
+        <article class="why-card reveal delay-1">
+          <div class="why-icon" aria-hidden="true">🏆</div>
+          <div class="why-info">
+            <h3>جودة معتمدة</h3>
+            <p>نستخدم فقط أفضل خامات الألمنيوم العالمية مع اختبارات جودة صارمة قبل التركيب.</p>
+          </div>
+        </article>
+        <article class="why-card reveal delay-2">
+          <div class="why-icon" aria-hidden="true">⏱️</div>
+          <div class="why-info">
+            <h3>التسليم في الوقت</h3>
+            <p>نلتزم بالمواعيد المتفق عليها دون أي تأخير، لأن وقتك ثمين بالنسبة لنا.</p>
+          </div>
+        </article>
+        <article class="why-card reveal delay-3">
+          <div class="why-icon" aria-hidden="true">💰</div>
+          <div class="why-info">
+            <h3>أسعار تنافسية</h3>
+            <p>أفضل جودة بأفضل سعر في السوق. نقدم عروض أسعار شفافة بدون أي تكاليف مخفية.</p>
+          </div>
+        </article>
+        <article class="why-card reveal delay-4">
+          <div class="why-icon" aria-hidden="true">🛡️</div>
+          <div class="why-info">
+            <h3>ضمان شامل</h3>
+            <p>نضمن جميع أعمالنا لفترات طويلة، وفريق خدمة ما بعد البيع دائماً في خدمتك.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- GALLERY: 18 صورة حقيقية بدون تكرار — أول صورتين فقط تحميل فوري والباقي كسول -->
+    <section id="gallery" aria-label="معرض الأعمال">
+      <div class="section-header reveal">
+        <span class="section-tag">معرض الأعمال</span>
+        <h2 class="section-title">أعمالنا تتحدث <span class="gold-text">عنّا</span></h2>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-item" onclick="openLightbox(this)" tabindex="0" role="button" aria-label="عرض صورة مطبخ ألمنيوم مودرن بتصميم حرف L">
+          <img src="images/IMG-20261106-WA0013.jpg" alt="مطبخ ألمنيوم مودرن بتصميم حرف L – من أعمال مطابخ أبو عمر بالرياض" onerror="this.onerror=null;this.src='images/hero.jpg'" loading="eager" decoding="async" fetchpriority="high" width="600" height="450" />
+          <div class="gallery-overlay" aria-hidden="true"><span class="overlay-icon">🔍</span><span class="overlay-label">عرض</span></div>
+        </figure>
+        <figure class="gallery-item" onclick="openLightbox(this)" tabindex="0" role="button" aria-label="عرض صورة مطبخ ألمنيوم فاخر بخزائن علوية وسفلية">
+          <img src="images/IMG-20261106-WA0014.jpg" alt="مطبخ ألمنيوم فاخر بخزائن علوية وسفلية – تنفيذ أبو عمر الرياض" onerror="this.onerror=null;this.src='images/hero.jpg'" loading="eager" decoding="async" fetchpriority="high" width="600" height="450" />
+          <div class="gallery-overlay" aria-hidden="true"><span class="overlay-icon">🔍</span><span class="overlay-label">عرض</span></div>
+        </figure>
+        <figure class="gallery-item" onclick="openLightbox(this)" tabindex="0" role="button" aria-label="عرض صورة مطبخ ألمنيوم عصري بإضاءة مخفية">
+          <img src="images/IMG-20261106-WA0015.jpg" alt="مطبخ ألمنيوم عصري بإضاءة مخفية – مشاريع مطابخ أبو عمر" onerror="this.onerror=null;this.src='images/hero.jpg'" loading="lazy" decoding="async" fetchpriority="low" width="600" height="450" />
+          <div class="gallery-overlay" aria-hidden="true"><span class="overlay-icon">🔍</span><span class="overlay-label">عرض</span></div>
+        </figure>
+        <figure class="gallery-item" onclick="openLightbox(this)" tabindex="0" role="button" aria-label="عرض صورة تصميم مطبخ ألمنيوم حسب المساحة">
+          <img src="images/IMG-20261106-WA0016.jpg" alt="تصميم مطبخ ألمنيوم حسب المساحة والذوق – مطابخ أبو عمر الرياض" onerror="this.onerror=null;this.src='images/hero.jpg'" loading="lazy" decoding="async" fetchpriority="low" width="600" height="450" />
+          <div class="gallery-overlay" aria-hidden="true"><span class="overlay-icon">🔍</span><span class="overlay-label">عرض</span></div>
+        </figure>
+        <figure class="gallery-item" onclick="openLightbox(this)" tabindex="0" role="button" aria-label="عرض صورة مطبخ ألمنيوم بألوان هادئة وتشطيب فاخر">
+          <img src="images/IMG-20261106-WA0017.jpg" alt="مطبخ ألمنيوم بألوان هادئة وتشطيب فاخر – أبو عمر بالرياض" onerror="this.onerror=null;this.src='images/hero.jpg'" loading="lazy" decoding="async" fetchpriority="low" width="600" height="450" />
+          <div class="gallery-overlay" aria-hidden="true"><span class="overlay-icon">🔍</span><span class="overlay-label">عرض</span></div>
+        </figure>
+        <figure class="gallery-item" onclick="openLightbox(this)" tabindex="0" role="button" aria-label="عرض صورة تركيب مطبخ ألمنيوم مقاوم للرطوبة والحرارة">
+          <img src="images/IMG-20261106-WA0018.jpg" alt="تركيب مطبخ ألمنيوم مقاوم للرطوبة والحرارة – الرياض" onerror="this.onerror=null;this.src='images/hero.jpg'" loading="lazy" decoding="async" fetchpriority="low" width="600" height="450" />
+          <div class="gallery-overlay" aria-hidden="true"><span class="overlay-icon">🔍</span><span class="overlay-label">عرض</span></div>
+        </figure>
+        <figure class="gallery-item" onclick="openLightbox(this)" tabindex="0" role="button" aria-label="عرض صورة مطبخ ألمنيوم صغير المساحة باستغلال ذكي للتخزين">
+          <img src="images/IMG-20261106-WA0019.jpg" alt="مطبخ ألمنيوم صغير المساحة باستغلال ذكي للتخزين – أبو عمر" onerror="this.onerror=null;this.src='images/hero.jpg'" loading="lazy" decoding="async" fetchpriority="low" width="600" height="450" />
+          <div class="gallery-overlay" aria-hidden="true"><span class="overlay-icon">🔍</span><span class="overlay-label">عرض</span></div>
+        </figure>
+        <figure class="gallery-item" onclick="openLightbox(this)" tabindex="0" role="button" aria-label="عرض صورة مطبخ ألمنيوم عائلي واسع">
+          <img src="images/IMG-20261106-WA0020.jpg" alt="مطبخ ألمنيوم عائلي واسع – تصميم وتنفيذ مطابخ أبو عمر" onerror="this.onerror=null;this.src='images/hero.jpg'" loading="lazy" decoding="async" fetchpriority="low" width="600" height="450" />
+          <div class="gallery-overlay" aria-hidden="true"><span class="overlay-icon">🔍</span><span class="overlay-label">عرض</span></div>
+        </figure>
+        <figure class="gallery-item" onclick="openLightbox(this)" tabindex="0" role="button" aria-label="عرض صورة خزائن مطبخ ألمنيوم بإكسسوارات تنظيم داخلية">
+          <img src="images/IMG-20261106-WA0021.jpg" alt="خزائن مطبخ ألمنيوم بإكسسوارات تنظيم داخلية – الرياض" onerror="this.onerror=null;this.src='images/hero.jpg'" loading="lazy" decoding="async" fetchpriority="low" width="600" height="450" />
+          <div class="gallery-overlay" aria-hidden="true"><span class="overlay-icon">🔍</span><span class="overlay-label">عرض</span></div>
+        </figure>
+        <figure class="gallery-item" onclick="openLightbox(this)" tabindex="0" role="button" aria-label="عرض صورة مطبخ ألمنيوم بواجهة لامعة ومقابض مخفية">
+          <img src="images/IMG-20261106-WA0022.jpg" alt="مطبخ ألمنيوم بواجهة لامعة ومقابض مخفية – مطابخ أبو عمر" onerror="this.onerror=null;this.src='images/hero.jpg'" loading="lazy" decoding="async" fetchpriority="low" width="600" height="450" />
+          <div class="gallery-overlay" aria-hidden="true"><span class="overlay-icon">🔍</span><span class="overlay-label">عرض</span></div>
+        </figure>
+        <figure class="gallery-item" onclick="openLightbox(this)" tabindex="0" role="button" aria-label="عرض صورة تجديد مطبخ قديم إلى مطبخ ألمنيوم حديث">
+          <img src="images/IMG-20261106-WA0023.jpg" alt="تجديد وترميم مطبخ قديم إلى مطبخ ألمنيوم حديث – أبو عمر بالرياض" onerror="this.onerror=null;this.src='images/hero.jpg'" loading="lazy" decoding="async" fetchpriority="low" width="600" height="450" />
+          <div class="gallery-overlay" aria-hidden="true"><span class="overlay-icon">🔍</span><span class="overlay-label">عرض</span></div>
+        </figure>
+        <figure class="gallery-item" onclick="openLightbox(this)" tabindex="0" role="button" aria-label="عرض صورة مطبخ ألمنيوم بتصميم مفتوح على الصالة">
+          <img src="images/IMG-20261106-WA0024.jpg" alt="مطبخ ألمنيوم بتصميم مفتوح على الصالة – مطابخ أبو عمر الرياض" onerror="this.onerror=null;this.src='images/hero.jpg'" loading="lazy" decoding="async" fetchpriority="low" width="600" height="450" />
+          <div class="gallery-overlay" aria-hidden="true"><span class="overlay-icon">🔍</span><span class="overlay-label">عرض</span></div>
+        </figure>
+        <figure class="gallery-item" onclick="openLightbox(this)" tabindex="0" role="button" aria-label="عرض صورة مطبخ ألمنيوم مع جزيرة وسطية">
+          <img src="images/IMG-20261106-WA0025.jpg" alt="مطبخ ألمنيوم مع جزيرة وسطية – تصميم مطابخ أبو عمر" onerror="this.onerror=null;this.src='images/hero.jpg'" loading="lazy" decoding="async" fetchpriority="low" width="600" height="450" />
+          <div class="gallery-overlay" aria-hidden="true"><span class="overlay-icon">🔍</span><span class="overlay-label">عرض</span></div>
+        </figure>
+        <figure class="gallery-item" onclick="openLightbox(this)" tabindex="0" role="button" aria-label="عرض صورة تفاصيل تشطيب مطبخ ألمنيوم عالي الجودة">
+          <img src="images/IMG-20261106-WA0026.jpg" alt="تفاصيل تشطيب مطبخ ألمنيوم عالي الجودة – أبو عمر بالرياض" onerror="this.onerror=null;this.src='images/hero.jpg'" loading="lazy" decoding="async" fetchpriority="low" width="600" height="450" />
+          <div class="gallery-overlay" aria-hidden="true"><span class="overlay-icon">🔍</span><span class="overlay-label">عرض</span></div>
+        </figure>
+        <figure class="gallery-item" onclick="openLightbox(this)" tabindex="0" role="button" aria-label="عرض صورة مطبخ ألمنيوم عملي بمساحة مخصصة للأجهزة">
+          <img src="images/IMG-20261106-WA0027.jpg" alt="مطبخ ألمنيوم عملي بمساحة مخصصة للأجهزة – مطابخ أبو عمر" onerror="this.onerror=null;this.src='images/hero.jpg'" loading="lazy" decoding="async" fetchpriority="low" width="600" height="450" />
+          <div class="gallery-overlay" aria-hidden="true"><span class="overlay-icon">🔍</span><span class="overlay-label">عرض</span></div>
+        </figure>
+        <figure class="gallery-item" onclick="openLightbox(this)" tabindex="0" role="button" aria-label="عرض صورة مطبخ ألمنيوم كلاسيكي بلمسة عصرية">
+          <img src="images/IMG-20261106-WA0028.jpg" alt="مطبخ ألمنيوم كلاسيكي بلمسة عصرية – الرياض" onerror="this.onerror=null;this.src='images/hero.jpg'" loading="lazy" decoding="async" fetchpriority="low" width="600" height="450" />
+          <div class="gallery-overlay" aria-hidden="true"><span class="overlay-icon">🔍</span><span class="overlay-label">عرض</span></div>
+        </figure>
+        <figure class="gallery-item" onclick="openLightbox(this)" tabindex="0" role="button" aria-label="عرض صورة مطبخ ألمنيوم بأرفف زجاجية وإضاءة LED">
+          <img src="images/IMG-20261106-WA0029.jpg" alt="مطبخ ألمنيوم بأرفف زجاجية وإضاءة LED – مطابخ أبو عمر بالرياض" onerror="this.onerror=null;this.src='images/hero.jpg'" loading="lazy" decoding="async" fetchpriority="low" width="600" height="450" />
+          <div class="gallery-overlay" aria-hidden="true"><span class="overlay-icon">🔍</span><span class="overlay-label">عرض</span></div>
+        </figure>
+        <figure class="gallery-item" onclick="openLightbox(this)" tabindex="0" role="button" aria-label="عرض صورة نموذج مطبخ ألمنيوم منفذ حديثاً">
+          <img src="images/IMG-20261106-WA0030.jpg" alt="نموذج مطبخ ألمنيوم منفذ حديثاً – مطابخ أبو عمر بالرياض" onerror="this.onerror=null;this.src='images/hero.jpg'" loading="lazy" decoding="async" fetchpriority="low" width="600" height="450" />
+          <div class="gallery-overlay" aria-hidden="true"><span class="overlay-icon">🔍</span><span class="overlay-label">عرض</span></div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CONTACT CTA -->
+    <section id="contact" aria-label="تواصل معنا">
+      <div class="reveal">
+        <h2 class="contact-title">
+          هل أنت مستعد لمطبخ<br/>
+          <span>يبهر ضيوفك؟</span>
+        </h2>
+        <p class="contact-sub">تواصل معنا الآن واحصل على استشارة مجانية وعرض سعر بدون التزام</p>
+        <div class="contact-phones" aria-label="أرقام الاتصال">
+          <a href="tel:+966532757862" class="contact-phone-card" aria-label="اتصل على 0532757862">📞 053 275 7862</a>
+          <a href="tel:+966504715788" class="contact-phone-card" aria-label="اتصل على 0504715788">📞 050 471 5788</a>
+        </div>
+        <div class="contact-actions">
+          <a href="https://wa.me/966532757862" class="btn btn-gold" target="_blank" rel="noopener noreferrer">💬 راسلنا واتساب الآن</a>
+          <a href="https://www.tiktok.com/@abo2omer" data-tiktok class="btn btn-tiktok" target="_blank" rel="noopener noreferrer">🎵 تابعنا على تيك توك</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer id="footer" role="contentinfo">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#hero" class="logo" aria-label="مطابخ أبو عمر">مطابخ <span>أبو عمر</span></a>
+        <p>
+          نصمم ونركب أفضل المطابخ الألمنيوم في الرياض.
+          خبرة أكثر من ١٢ سنة في تصميم وتركيب المطابخ الألمنيوم.
+        </p>
+        <div class="social-links" aria-label="روابط التواصل الاجتماعي">
+          <a href="https://wa.me/966532757862" class="social-link" aria-label="واتساب" title="واتساب">💬</a>
+          <a href="https://www.tiktok.com/@abo2omer" data-tiktok class="social-link" aria-label="تيك توك" title="تيك توك" target="_blank" rel="noopener noreferrer">🎵</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>روابط سريعة</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="#about">من نحن</a></li>
+          <li><a href="#services">خدماتنا</a></li>
+          <li><a href="#why-us">لماذا نحن</a></li>
+          <li><a href="#gallery">معرض الأعمال</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>معلومات التواصل</h4>
+        <div class="footer-contact-item">
+          <span>📞</span>
+          <a href="tel:+966532757862" style="color:inherit;text-decoration:none;direction:ltr;">053 275 7862</a>
+        </div>
+        <div class="footer-contact-item">
+          <span>📞</span>
+          <a href="tel:+966504715788" style="color:inherit;text-decoration:none;direction:ltr;">050 471 5788</a>
+        </div>
+        <div class="footer-contact-item">
+          <span>📍</span>
+          <span>شمال الرياض، المملكة العربية السعودية</span>
+        </div>
+        <div class="footer-contact-item">
+          <span>🕐</span>
+          <span>السبت – الخميس | ٨ص – ١٠م</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> مطابخ أبو عمر — جميع الحقوق محفوظة</span>
+      <span>تصميم وبرمجة: إبراهيم الحداد</span>
+    </div>
+  </footer>
+
+  <!-- ═══ WHATSAPP FLOATING BUTTON ═══ -->
+  <div class="whatsapp-float" aria-label="تواصل عبر واتساب">
+    <a href="https://wa.me/966532757862" class="whatsapp-btn" aria-label="واتساب 053 275 7862" title="واتساب الرقم الأول" target="_blank" rel="noopener noreferrer">💬</a>
+    <a href="https://wa.me/966504715788" class="whatsapp-btn whatsapp-btn-secondary" aria-label="واتساب 050 471 5788" title="واتساب الرقم الثاني" target="_blank" rel="noopener noreferrer">📞</a>
+    <span class="whatsapp-tooltip" aria-hidden="true">تواصل واتساب</span>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
